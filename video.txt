@@ -1,0 +1,9 @@
+https://www.youtube.com/watch?v=QkGqjPFIGCA
+
+Pasos a seguir
+1 - Creamos el entorno con conda como en el API-1
+2 - Activamos el entorno como esta en el API-1
+3 - Instalamos pip install fastapi uvicorn 
+4 - instalamos pip install 'pymongo[srv]' 
+5 - Hacemos uvicorn main:app --reload (esto lo que hara es cargar la api en memoria y si hago modificaciones actualizarla)
+
